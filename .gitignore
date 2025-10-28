@@ -1,0 +1,27 @@
+# Java / Maven
+/target/
+*.jar
+*.war
+*.class
+*.log
+*.tmp
+
+# IDEs
+/.idea/
+/.vscode/
+/*.iml
+/.classpath
+/.project
+/.settings/
+/bin/
+/build/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos sensíveis
+application.properties
+.env
+*.key
+*.pem

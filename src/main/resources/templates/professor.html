@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prof. Jairon Pinheiro | Conheça o Professor</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" th:href="@{/css/style.css}" href="/css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- ========================================================= -->
+  <!-- HEADER -->
+  <!-- ========================================================= -->
+  <header class="site-header">
+    <div class="header-content">
+      <div class="logo-box">
+        <img src="/img/logo.png" alt="Logo Prof. Jairon Pinheiro" class="logo" />
+      </div>
+      <div class="titulo">
+        <h1>Quem é o Professor Jairon Pinheiro?</h1>
+        <p>Inclusão que abraça. Educação que transforma.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================= -->
+  <!-- NAVEGAÇÃO SUPERIOR -->
+  <!-- ========================================================= -->
+  <nav class="top-nav">
+    <a href="/" class="btn-voltar">
+      <i class="fa-solid fa-arrow-left"></i> Voltar ao início
+    </a>
+  </nav>
+
+  <!-- ========================================================= -->
+  <!-- CONTEÚDO PRINCIPAL -->
+  <!-- ========================================================= -->
+  <main class="layout-single fade-in">
+
+    <!-- PERFIL -->
+    <section class="perfil">
+      <img src="/img/professor-foto.jpg" alt="Foto do Professor Jairon Pinheiro" class="foto-perfil" />
+
+      <p>
+        O <strong>Professor <span class="destaque">Jairon Pinheiro da Silva</span></strong> é um
+        <strong>educador</strong> e <strong>neuropsicopedagogo clínico</strong> especialista cuja trajetória
+        inspira respeito, sensibilidade e compromisso social.
+      </p>
+
+      <p>
+        Maranhense de nascimento e brasiliense de coração há mais de 20 anos, construiu uma
+        carreira marcada pela <strong>dedicação à educação pública</strong>, à
+        <strong>formação docente</strong> e ao <strong>acolhimento de crianças e famílias</strong> em vulnerabilidade social.
+      </p>
+
+      <p>
+        Formado em <strong>Letras</strong> e <strong>Pedagogia</strong>, com especialização em
+        <strong>Educação Especial</strong> e <strong>Análise do Comportamento</strong>, é
+        <strong>mestre em Ética</strong> e <strong>doutorando em Ciências da Reabilitação</strong>.
+      </p>
+
+      <p>
+        Atua há <strong>25 anos na docência</strong>, sendo professor da <strong>Secretaria de Educação do Distrito Federal</strong>,
+        gestor educacional e professor de pós-graduação no <strong>Instituto IFI</strong>, onde também coordena cursos e projetos
+        voltados à <strong>neurociência</strong> e à <strong>educação inclusiva</strong>.
+      </p>
+    </section>
+
+    <!-- TRAJETÓRIA -->
+    <section class="trajetoria">
+      <h2>Educar com propósito e afeto</h2>
+      <p>
+        Mais do que um especialista, Jairon é um <strong>educador por vocação</strong> e um
+        <strong>terapeuta por empatia</strong>. Ele acredita que a <strong>educação</strong> é a maior
+        ferramenta de transformação humana e social, capaz de romper ciclos de exclusão e abrir caminhos
+        para o desenvolvimento integral.
+      </p>
+
+      <p>
+        Seu trabalho une <strong>ciência</strong>, <strong>emoção</strong> e <strong>humanidade</strong>,
+        refletindo o compromisso de formar professores, orientar famílias e acolher crianças
+        <strong>neurodivergentes</strong>, com destaque para casos de <strong>TEA</strong>,
+        <strong>TDAH</strong> e <strong>dificuldades de aprendizagem</strong>.
+      </p>
+    </section>
+
+    <!-- AÇÕES E PROJETOS -->
+    <section class="acoes">
+      <h2>Ações e projetos que transformam realidades</h2>
+
+      <div class="galeria">
+        <figure>
+          <div class="thumb">
+            <img src="/img/palestra1.jpg" alt="Foto de palestra 1" />
+          </div>
+          <figcaption>
+            <strong>Bolsas Sociais de Pós-Graduação</strong> – Mais de <strong>80 profissionais</strong> beneficiados com formação em
+            <strong>neuropsicopedagogia</strong> e <strong>práticas inclusivas</strong>.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <div class="thumb">
+            <!-- se necessário, use classes de foco: focus-left/right/top/bottom -->
+            <img src="/img/palestra2.jpg" alt="Foto de palestra 2" />
+          </div>
+          <figcaption>
+            <strong>Palestras Gratuitas e Formações</strong> – Capacitação de educadores e famílias em escolas públicas e creches do DF.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <div class="thumb">
+            <img src="/img/palestra3.jpg" alt="Foto de palestra 3" />
+          </div>
+          <figcaption>
+            <strong>Atendimento Psicopedagógico Social</strong> – Acolhimento de crianças e famílias com valores acessíveis ou gratuitos,
+            priorizando o cuidado humano e o fortalecimento emocional.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- COMPROMISSO -->
+    <section class="compromisso">
+      <h2>Compromisso e causa</h2>
+
+      <div class="galeria">
+        <figure>
+          <div class="thumb">
+            <img src="/img/atendimento1.jpg" alt="Atendimento clínico 1" />
+          </div>
+          <figcaption>
+            Com uma visão humanizada e baseada em evidências, o Professor Jairon luta por
+            <strong>políticas públicas sustentáveis e inclusivas</strong>, que garantam o
+            atendimento multidisciplinar dentro das escolas e o apoio real aos professores e famílias.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <div class="thumb">
+            <img src="/img/atendimento2.jpg" alt="Atendimento clínico 2" />
+          </div>
+          <figcaption>
+            Ele reconhece os desafios enfrentados diariamente pelos docentes e propõe
+            <strong>modelos de acolhimento pedagógico</strong> fundamentados na ciência, beneficiando tanto
+            <strong>crianças neurodivergentes</strong> quanto <strong>típicas</strong>, fortalecendo o aprendizado
+            e a convivência escolar.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <div class="thumb">
+            <img src="/img/atendimento3.jpg" alt="Atendimento clínico 3" />
+          </div>
+          <figcaption>
+            Ações que fortalecem o vínculo entre escolas, famílias e comunidades, promovendo inclusão real e empatia.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- MENSAGEM FINAL -->
+    <section class="mensagem">
+      <h3>🌱 Mensagem de acolhimento</h3>
+      <blockquote>
+        “Acredito na força da educação que acolhe, ensina e transforma.
+        Cada criança tem um potencial único, e nosso papel é ajudá-la a florescer.”
+      </blockquote>
+    </section>
+
+    <!-- BOTÃO SEJA UM APOIADOR -->
+    <div class="apoio">
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSfJgek950oOc52IQ71p3GBTO3AhSnCfjxjdb12J-WqmmnGdig/viewform?usp=dialog"
+        target="_blank"
+        class="btn-whatsapp"
+      >
+        <i class="fab fa-whatsapp"></i> Seja um apoiador!
+      </a>
+    </div>
+
+    <!-- NAVEGAÇÃO INFERIOR -->
+    <nav class="bottom-nav">
+      <a href="/" class="btn-voltar">
+        <i class="fa-solid fa-arrow-left"></i> Voltar ao início
+      </a>
+    </nav>
+
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- FOOTER -->
+  <!-- ========================================================= -->
+  <footer>
+    <p>
+      📩 <strong>Contato:</strong>
+      <a href="mailto:alvarolangtech@gmail.com" class="email-link">alvarolangtech@gmail.com</a>
+      <span class="devsecops">| DevSecOps 🔒</span>
+    </p>
+  </footer>
+</body>
+</html>

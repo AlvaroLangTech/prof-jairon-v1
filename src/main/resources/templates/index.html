@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prof. Jairon Pinheiro | Educação que Transforma</title>
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" th:href="@{/css/style.css}" />
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous"
+  />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+</head>
+
+<body>
+  <!-- ========================================================= -->
+  <!-- HEADER -->
+  <!-- ========================================================= -->
+  <header class="site-header">
+    <div class="header-content">
+      <div class="logo-box fade-in">
+        <img src="/img/logo.png" alt="Logo Prof. Jairon Pinheiro" class="logo" />
+      </div>
+
+      <div class="titulo fade-in">
+        <h1>Prof. Jairon Pinheiro</h1>
+        <p id="frase"></p>
+      </div>
+
+      <!-- QR Code fixo (somente no desktop) -->
+      <div class="qr-container desktop-only">
+        <img src="/qr" alt="QR Code do site" class="qr-fixo" />
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================= -->
+  <!-- CONTEÚDO PRINCIPAL -->
+  <!-- ========================================================= -->
+  <main class="layout fade-in">
+    <!-- COLUNA 1 -->
+    <section class="col esquerda destaque-esquerda">
+      <h2>Saiba mais!</h2>
+      <p>
+        Educador comprometido com a inclusão, o desenvolvimento humano e a
+        conscientização, atuando com foco em práticas inovadoras de ensino e
+        políticas públicas de acessibilidade.
+      </p>
+
+      <div class="botao-destaque">
+        <i class="fa-solid fa-hand-point-right mao-animada"></i>
+        <a href="/professor" class="btn-azul-pulsante">Conheça o Professor</a>
+      </div>
+    </section>
+
+    <!-- COLUNA 2 -->
+    <section class="col centro mini-vlog">
+      <h2>Mini Vlog</h2>
+      <p>
+        Acompanhe reflexões sobre inclusão, cidadania e educação transformadora.
+      </p>
+      <a
+        href="https://instagram.com/profjaironpinheiro"
+        target="_blank"
+        class="btn-instagram"
+      >
+        <i class="fab fa-instagram"></i> Ver no Instagram
+      </a>
+    </section>
+
+    <!-- COLUNA 3 -->
+    <aside class="col direita menu-lateral">
+      <a href="#" class="menu-item">
+        Agenda <span class="badge">– Em breve</span>
+      </a>
+      <a href="#" class="menu-item">
+        Palestras e Eventos <span class="badge">– Em breve</span>
+      </a>
+      <a href="#" class="menu-item">
+        Sou Mãe Atípica <span class="badge">– Em breve</span>
+      </a>
+      <a href="#" class="menu-item">
+        Espaço Professor <span class="badge">– Em breve</span>
+      </a>
+
+      <a
+        href="https://instagram.com/institutoifi"
+        target="_blank"
+        class="menu-item vermelho"
+      >
+        <i class="fa-solid fa-hand-holding-heart"></i> Instituto IFI
+      </a>
+
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSfJgek950oOc52IQ71p3GBTO3AhSnCfjxjdb12J-WqmmnGdig/viewform?usp=dialog"
+        target="_blank"
+        class="menu-item whatsapp"
+      >
+        <i class="fab fa-whatsapp"></i> Seja um apoiador!
+      </a>
+
+      <button class="btn btn-dark desktop-only" onclick="compartilharSite()">
+        📲 Compartilhar este site
+      </button>
+    </aside>
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- QR CODE + BOTÃO MOBILE -->
+  <!-- ========================================================= -->
+  <div class="mobile-only">
+    <div class="qr-container">
+      <img src="/qr" alt="QR Code do site" class="qr-fixo" />
+    </div>
+    <button class="btn btn-dark" onclick="compartilharSite()">
+      📲 Compartilhar este site
+    </button>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- FOOTER -->
+  <!-- ========================================================= -->
+  <footer>
+    <div class="social">
+      <a
+        href="https://www.linkedin.com/in/álvaro-noronha-2075a5248"
+        target="_blank"
+        title="LinkedIn"
+      >
+        <i class="fab fa-linkedin"></i>
+      </a>
+    </div>
+
+    <p>
+      📩 <strong>Entre em contato:</strong>
+      <a href="mailto:alvarolangtech@gmail.com" class="email-link"
+        >alvarolangtech@gmail.com</a
+      >
+      <span class="devsecops">| DevSecOps 🔒</span>
+    </p>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- JS -->
+  <!-- ========================================================= -->
+  <script th:src="@{/js/main.js}"></script>
+
+  <script>
+    function compartilharSite() {
+      if (navigator.share) {
+        navigator.share({
+          title: 'Prof. Jairon Pinheiro',
+          text: 'Conheça o projeto Educação que Transforma!',
+          url: window.location.href
+        });
+      } else {
+        alert('Seu navegador não suporta compartilhamento direto.');
+      }
+    }
+  </script>
+</body>
+</html>
